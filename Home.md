@@ -1,1 +1,1 @@
-Welcome to the Korrostop4.0-FR wiki!
+Informations en langue française
