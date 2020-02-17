@@ -21,39 +21,39 @@
     1. [Configuration Connexion](Manuel-Configuration-Connexion)
     1. [Date / Heure](Manuel-Configuration-Date-Heure)
     1. [Langues](Manuel-Configuration-Langues)
-    1. [System](Manuel-Konfiguration-System)
-    1. [Benutzerinterface](Manuel-Konfiguration-Benutzerinterface)
-    1. [Benutzerverwaltung](Manuel-Konfiguration-Benutzerverwaltung)
-    1. [Netzwerk](Manuel-Konfiguration-Netzwerk)
-    1. [Update](Manuel-Konfiguration-Update)
-    1. [Alarm](Manuel-Konfiguration-Alarm)
-    1. [PLC](Manuel-Konfiguration-PLC)
-    1. [Internals](Manuel-Konfiguration-Internals)
-    1. [Info/Calibrate](Manuel-Konfiguration-InfoCalibrate)
-    1. [Delivery Default](Manuel-Konfiguration-DeliveryDefault)
-    1. [Restart](Manuel-Konfiguration-Restart)
-    1. [Logout](Manuel-Konfiguration-Logout)
-1. [Webserver](Manuel-Webserver) _(in Arbeit)_
-1. [Restserver](Manuel-Restserver) _(in Arbeit)_
-1. [Rechtesystem](Manuel-Rechtesystem) _(in Arbeit)_
-1. [Konsole](Manuel-Konsole) _(in Arbeit)_
-1. [PLC Ansteuerung](Manuel-PLCAnsteuerung) _(in Arbeit)_
-1. [Prozessautomatisierung](Manuel-Prozessautomatisierung) _(in Arbeit)_
-1. [Netzwerkanbindung](Manuel-Netzwerkanbindung) _(in Arbeit)_
+    1. [Système](Manuel-Configuration-Système)
+    1. [Interface-utilisateur](Manuel-Configuration-Interface-utilisateur)
+    1. [Gestion des utilisateurs](Manuel-Configuration-Gestion-des-utilisateurs)
+    1. [Réseau](Manuel-Configuration-Réseau)
+    1. [Mise à jour](Manuel-Configuration-Mise-à-jour)
+    1. [Alarmes](Manuel-Configuration-des-alarmes)
+    1. [PLC](Manuel-Configuration-PLC)
+    1. [Intérieur](Manuel-Configuration-Intérieur)
+    1. [Info/Calibrage](Manuel-Configuration-Info-Calibrage)
+    1. [Livraison par défaut](Manuel-Configuration-Livraison-par-défaut)
+    1. [Redémarrage](Manuel-Configuration-Redémarrage)
+    1. [Déconnexion](Manuel-Configuration-Déconnexion)
+1. [Webserver](Manuel-Webserver) _(en construction)_
+1. [Restserver](Manuel-Restserver) _(en construction)_
+1. [Système de droits](Manuel-Système-de-droits) _(en construction)_
+1. [Console](Manuel-Console) _(en construction)_
+1. [Commande PLC](Manuel-Commande_PLC) _(en construction)_
+1. [Automatisation des processus](Manuel-Automatisation-des-processus) _(en construction)_
+1. [Connexion au réseau](Manuel-Connexion-au-réseau) _(en construction)_
 
-#### [ANHANG](ANHANG)
-1. [virtuelle Tastaturen](ANHANG-Tastaturen)
-    1. [Nummerische Eingabe](ANHANG-Nummerische-Eingabe)
-    1. [Text Eingabe](ANHANG-Text-Eingabe)
-1. [SD-Karten](ANHANG-SD-Cards)
-1. [Log Datenformat](ANHANG-Log-Datenformat) _(in Arbeit)_
-1. [Sprachelemente](ANHANG-Sprachelemente) _(in Arbeit)_
-1. [Konsolen Kommandos](ANHANG-Konsolen-Kommandos) _(in Arbeit)_
-1. [USB Serial](ANHANG-USB-Serial) _(in Arbeit)_
-1. [Zeitzonen](ANHANG-Zeitzonen)
+#### [ANNEXE](ANNEXE)
+1. [Claviers virtuels](ANNEXE-claviers-virtuels)
+    1. [Saisie numérique](ANNEXE-Saisie-numérique)
+    1. [Saisie de texte](ANNEXE-Saisie-de-texte)
+1. [Cartes SD](ANNEXE-Cartes-SD)
+1. [Format de données journal](ANNEXE-Format-de-données-journal) _(en construction)_
+1. [Éléments linguistiques](ANNEXE-Éléments-linguistiques) _(en construction)_
+1. [Commandes des consoles](ANNEXE-Commandes-des-consoles) _(en construction)_
+1. [USB de série](ANNEXE-USB-de-série) _(en construction)_
+1. [Zones horaires](ANNEXE-Zones-horaires)
 
-#### [Versions](Versions) _(in Arbeit)_
+#### [Versions](Versions) _(en construction)_
 ---
-#### [Manuel IT](Manuel-IT) _(in Arbeit)_
+#### [Manuel IT](Manuel-IT) _(en construction)_
 ---
-#### [Manuel développeurs](Manuel-développeurs) _(in Arbeit)_
+#### [Manuel développeurs](Manuel-développeurs) _(en construction)_
