@@ -8,32 +8,32 @@ Conçus à l'origine pour une utilisation industrielle pour le [traitement de l'
 
 La combinaison d' _**E.KO IONISER**_ avec _**Korrostop4.0**_ est compatible avec toutes les machines d'électroérosion (quel que soit le fabricant) et, grâce à ses nombreux canaux de communication, s'intègre parfaitement dans l'informatique d'entreprises existantes. _**Korrostop4.0**_ est l'appareil de mesure idéal pour perfectionner l'automatisation des processus dans votre entreprise. Voir également [**Fonctionnalités**](Toutes-les-fonctionnalités).
 
-## Vous trouverez ici :
-* [Inbetriebnahme von _**Korrostop4.0**_](Inbetriebnahme)
-* [Features von _**Korrostop4.0**_](Alle-Features)
-* [Handbuch von _**Korrostop4.0**_](Handbuch)
-* [Anhang zu Handbuch von _**Korrostop4.0**_](ANHANG)
+## Vous trouverez ici des informations en allemand sur :
+* [La mise en service de _**Korrostop4.0**_](Mise-en-service)
+* [Caractéristiques de _**Korrostop4.0**_](Toutes-les-fonctionnalités)
+* [Manuel de _**Korrostop4.0**_](Manuel)
+* [Annexe au manuel de _**Korrostop4.0**_](ANNEXE)
 
-**Besonders eiligen Lesern empfehlen wir, sich über folgende Kapitel einen schnellen Überblick zu verschaffen**
-* [Features von _**Korrostop4.0**_](Alle-Features) Informieren Sie sich hier, was _**Korrostop4.0**_ alles bietet
-* [Updates](Handbuch-Konfiguration-Update) Stellen Sie sicher, dass Ihr _**Korrostop4.0**_ immer am neuesten Stand ist!
-* [Versionen](Versionen) Neue Versionen und die damit verbundenen Änderungen finden Sie hier
+**Nous recommandons aux lecteurs particulièrement pressés d’avoir un aperçu rapide des chapitres suivants**
+* [Caractéristiques de _**Korrostop4.0**_](Toutes-les-fonctionnalités) Informez-vous ici, sur tout ce que _**Korrostop4.0**_ propose
+* [Mises à jour](Manuel-Configuration-Mise-à-jour) Assurez-vous que votre _**Korrostop4.0**_ est toujours à jour !
+* [Versions](Versions) Les nouvelles versions et leurs modifications sont disponibles ici
 
-Für andere Sprachen siehe auch die [entsprechenden Repositories](https://github.com/easymetal?tab=repositories)
+Pour les autres langues, voir également les [référentiels correspondants](https://github.com/easymetal?tab=repositories)
 
 
-![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/K4-head1.jpg)
+![Image](https://raw.githubusercontent.com/easymetal/Korrostop4.0-FR/master/Images/K4-head1.jpg)
 
-> Bild: _**Korrostop4.0**_ am _**E.KO IONISER 1501**_ 
+> Image: _**Korrostop4.0**_ sur _**E.KO IONISER 1501**_ 
 
 ## Key Player _**Korrostop4.0**_
 
-Projektleitung: **Stefan Freudenthaller**
+Gestion de projet: **Stefan Freudenthaller**
 
-Bereich|Konzept/Architektur|Durchführung
+Domaine|Concept/Architecture|Exécution
 -|-|-
-**Mechanik&Sensoren**|Horst Martin|Horst Martin, Stefan Freudenthaller
-**Elektronik**|Herbert Schodl EDV|Herbert Schodl EDV, Stefan Freudenthaller
-**Software**|Herbert Schodl EDV|Herbert Schodl EDV
-**Dokumentation**|Herbert Schodl EDV, Andrea Fröhlich|Herbert Schodl EDV, Andrea Fröhlich, Horst Martin, Stefan Freudenthaller
+**Mécanique & capteurs**|Horst Martin|Horst Martin, Stefan Freudenthaller
+**Électronique**|Herbert Schodl EDV|Herbert Schodl EDV, Stefan Freudenthaller
+**Logiciel**|Herbert Schodl EDV|Herbert Schodl EDV
+**Documentation**|Herbert Schodl EDV, Andrea Fröhlich|Herbert Schodl EDV, Andrea Fröhlich, Horst Martin, Stefan Freudenthaller
 
