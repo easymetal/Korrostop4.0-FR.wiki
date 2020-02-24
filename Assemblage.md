@@ -32,7 +32,7 @@ Pour les **E.KO IONISER 1502 / 1503**: (ici les deux **raccords sont inversés**
 ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/Explosionszeichnung_1502_small.jpg)
 
 * Vissez le `coupleur C1 LT ½" AG noir` au `raccord 1 K3 ½"`. Veuillez vérifier si la bague d’étanchéité est bien positionnée dans le `raccord 1 K3 ½"` 
-* Vissez le `coupleur C1 LT ½" AG noir` au `raccord 1 K3 ½"`. Veuillez vérifier si la bague d’étanchéité est bien positionnée dans le `raccord 1 K3 ½"` 
+* Vissez la `fiche C2 LT ½" AG noir` au `raccord 2 K4 ½"`. Veuillez vérifier si la bague d’étanchéité est bien positionnée dans le `raccord 2 K4 ½"` 
 
 ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/1502-Anschluss_small.jpg)
 
