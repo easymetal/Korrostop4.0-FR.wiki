@@ -2,7 +2,7 @@
 
 ### [Mise en service](Mise-en-service)
 1. [Pièces livrées](Pièces-livrées)
-1. [Fonctionnalités](Toutes-les-fonctionnalités)
+1. [Fonctionnalités](Fonctionnalités)
 1. [Assemblage](Assemblage)
 1. [Logiciel et paramètres](Logiciel-et-paramètres)
 
