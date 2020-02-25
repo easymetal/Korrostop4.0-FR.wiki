@@ -11,16 +11,16 @@ L'**écran réagit par pression**. Le bouton-poussoir rotatif peut être tourné
 
 Vous pouvez utiliser les **flèches grises du haut** (![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/left.jpg) ou ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/right.jpg)), können sie zum **vorherigen** oder **nächsten** Bildschirm wechseln.
 
-Durch drücken auf **weiß hinterlegten Text** schalten Sie zur **virtuellen Tastatur** siehe auch [ANHANG Tastaturen](ANHANG-Tastaturen). Mit der **virtuellen Tastatur** können Sie **Zahlen** oder **Texte** eingeben und anschließend zum Bildschirm zurückkehren.
+En appuyant sur le **texte en blanc**, vous passez au **clavier virtuel**, voir aussi [ANNEXE Claviers](ANNEXE-Claviers). Vous pouvez utiliser le **clavier virtuel** pour saisir des **chiffres** ou du **texte**, puis revenir à l'écran.zurückkehren.
 
-# Bedienung über Drehgeber
-Durch **drehen** des Drehgebers kann zwischen den Bildschirmen gewechselt werden. Je nach **Richtung** wird der **vorherige** oder der **nächste** **Bildschirm** ausgewählt. 
+# Fonctionnement via le bouton-poussoir rotatif
+Vous pouvez passer d'un écran à l'autre en **tournant** le bouton-poussoir. Selon la **direction** choisie, l’**écran précédent** ou **suivant** est sélectionné.
 
-Durch **drücken** des Drehgebers **aktivieren** Sie einen **Bildschirm** und können die **einzelnen Symbole** oder **Eingabetexte auswählen** (**Ausnahme** ist der **Analog- und Digitalbildschirm**: Drücken bewirkt einen **Wechsel** zwischen diesen beiden Bildschirmen). 
+En **appuyant** sur le bouton-poussoir, vous **activez** un **écran** et pouvez **sélectionner** les **différents symboles** ou **textes d'entrée** (**excepté** l'**écran analogique et numérique**) : une pression sur le bouton provoque le **basculement** d'un écran à l'autre).
 
-Beachten Sie bitte, dass **Konfigurationsbildschirme** nach dem Aufrufen **immer aktiviert** sind. Wenn Sie einen Bildschirm aktiviert haben, wird das **aktive Element** immer **gelb** dargestellt. Durch drehen des Drehgebers werden die Symbole bzw. Eingabefelder der Reihe nach angewählt (je nach Richtung in die Sie drehen). Wenn Sie den **Drehgeber drücken**, wird die **entsprechende Aktion** des angewählten Symbols / Eingabefeld ausgelöst.
+Veuillez noter que les **écrans de configuration** sont **toujours activés** après une pression sur le bouton. Lorsque vous activez un écran, l’**élément actif** est toujours affiché en **jaune**. En tournant le bouton-poussoir, les symboles ou champs de saisie sont sélectionnés l'un après l'autre selon le sens vers lequel vous tournez. Lorsque vous **appuyez** sur le **bouton-poussoir**, l’**action correspondante** du symbole/champ de saisie sélectionné est déclenchée.
 
-# Konfiguration
-In der **Konfiguration** kann festgelegt werden, ob Sie ein **Bedienelement aktivieren oder deaktivieren** wollen (um **unbeabsichtigtes Bedienen** zu verhindern). Es ist nicht möglich den Drehgeber **und** den Touchbildschirm zu deaktivieren. Einer der beiden muss aktiv bleiben, da sonst keine Eingabe mehr möglich wäre. 
+# Configuration
+Dans la **configuration**, vous pouvez choisir d'activer ou de désactiver un **élément de commande** (afin d'éviter un **fonctionnement involontaire**). Il n'est pas possible de désactiver le bouton-poussoir rotatif et l'écran tactile **en même temps**. L'un des deux doit rester actif, sinon aucune entrée n'est plus possible.
 
-Ebenso kann der **Startbildschirm konfiguriert** werden.
+L'**écran de démarrage** peut également être **configuré**.
