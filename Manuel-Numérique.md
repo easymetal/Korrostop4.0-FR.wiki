@@ -1,0 +1,14 @@
+![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgDigital_small.jpg)
+* 1 - Écran précédent
+* 2 - **Nom de l'appareil** (sur la base du numéro de série, peut être modifié á tout moment)
+* 3 - Écran suivant
+* 4 - **Valeur guide d'entrée** en µSiemens/cm
+* 5 - **Valeur guide de sortie** en µSiemens/cm
+* 6 - **Qualité de l'eau produite** du **E.KO IONISER** en pour cent
+* 7 - **Température de l'eau** dans l'**E.KO IONISER** (pour 1501 la température de l'eau sortante, pour 1502 et 1503, la température de l'eau entrante)
+* 8 - **Débit d'eau** en L/min. Les valeurs ne sont affichées correctement que lorsque de l'eau s'écoule !
+* 9 - Total d'eau écoulée à travers l'**E.KO IONISER**
+* 10 - Date actuelle / heure actuelle
+* 11 - **Valeurs minimales et maximales** de la valeur guide de sortie. Date et heure des valeurs mesurées min./max.
+
+Le système tricolore de l'écran analogique est également utilisé ici.
