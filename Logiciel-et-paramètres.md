@@ -8,7 +8,7 @@ Korrostop4.0 propose des possibilités et fonctions complètes. Seuls les élém
 > * L'appareil est livré avec un seul utilisateur. Celui-ci a le nom **korro** et le mot de passe est **stop**. Veuillez modifier les données d'accès après la mise en service.
 
 # Navigation et écrans principaux
-Dès que Korrostop4.0 est branché sur le courant, le programme démarre et l'écran de démarrage s'affiche. Lors du démarrage (boot en anglais), les composants du matériel et du logiciel sont testés et passent immédiatement à l'affichage des données de mesure. Via l'`écran tactile K5` ou le `bouton-poussoir rotatif K7`, vous pouvez naviguer à travers les différents écrans. Appuyez sur les flèches [Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/left.jpg) ou [Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/right.jpg) sur l'écran, ou tournez le bouton-poussoir.
+Dès que Korrostop4.0 est branché sur le courant, le programme démarre et l'écran de démarrage s'affiche. Lors du démarrage (boot en anglais), les composants du matériel et du logiciel sont testés et passent immédiatement à l'affichage des données de mesure. Via l'`écran tactile K5` ou le `bouton-poussoir rotatif K7`, vous pouvez naviguer à travers les différents écrans. Appuyez sur les flèches ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/left.jpg) ou ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/right.jpg) sur l'écran, ou tournez le bouton-poussoir.
 
 ## Affichage analogique des valeurs mesurées
 ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pdAnalog_small.jpg)
