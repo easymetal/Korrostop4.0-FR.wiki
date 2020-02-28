@@ -52,7 +52,7 @@
 1. [USB de série](ANNEXE-USB-de-série) _(en construction)_
 1. [Zones horaires](ANNEXE-Zones-horaires)
 
-#### [Versions](Versions) _(en construction)_
+#### [Versions](Versions)
 ---
 #### [Manuel IT](Manuel-IT) _(en construction)_
 ---
