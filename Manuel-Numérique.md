@@ -4,7 +4,7 @@
 * 3 - Écran suivant
 * 4 - **Valeur guide d'entrée** en µSiemens/cm
 * 5 - **Valeur guide de sortie** en µSiemens/cm
-* 6 - **Qualité de l'eau produite** du **E.KO IONISER** en pour cent
+* 6 - **Qualité de l'eau produite** du **E.KO IONISER** en pourcentage
 * 7 - **Température de l'eau** dans l'**E.KO IONISER** (pour 1501 la température de l'eau sortante, pour 1502 et 1503, la température de l'eau entrante)
 * 8 - **Débit d'eau** en L/min. Les valeurs ne sont affichées correctement que lorsque de l'eau s'écoule !
 * 9 - Total d'eau écoulée à travers l'**E.KO IONISER**
