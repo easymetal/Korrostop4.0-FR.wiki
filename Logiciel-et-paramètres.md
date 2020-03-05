@@ -8,7 +8,7 @@ Korrostop4.0 propose des possibilités et fonctions complètes. Seuls les élém
 > * L'appareil est livré avec un seul utilisateur. Celui-ci a le nom **korro** et le mot de passe est **stop**. Veuillez modifier les données d'accès après la mise en service.
 
 # Navigation et écrans principaux
-Dès que Korrostop4.0 est branché sur le courant, le programme démarre et l'écran de démarrage s'affiche. Lors du démarrage (boot en anglais), les composants du matériel et du logiciel sont testés et passent immédiatement à l'affichage des données de mesure. Via l'`écran tactile K5` ou le `bouton-poussoir rotatif K7`, vous pouvez naviguer à travers les différents écrans. Appuyez sur les flèches ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/left.jpg) ou ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/right.jpg) sur l'écran, ou tournez le bouton-poussoir.
+Dès que Korrostop4.0 est branché sur le courant, le programme démarre et l'écran de démarrage s'affiche. Lors du démarrage (boot en anglais), les composants du matériel et du logiciel sont testés et passent immédiatement à l'affichage des données de mesure. Via l'`écran tactile K5` ou le `bouton-poussoir rotatif K7`, vous pouvez naviguer à travers les différents écrans. Appuyez sur les flèches ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/left.jpg) ou ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/right.jpg) sur l'écran, ou tournez le bouton rotatif.
 
 ## Affichage analogique des valeurs mesurées
 ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pdAnalog_small.jpg)
@@ -17,7 +17,7 @@ Dès que Korrostop4.0 est branché sur le courant, le programme démarre et l'é
 * 3 - Écran suivant
 * 4 - **Valeur guide d'entrée** en µSiemens/cm
 * 5 - **Valeur guide de sortie** en µSiemens/cm
-* 6 - **Qualité de l'eau produite** du **E.KO IONISER** en pour cent
+* 6 - **Qualité de l'eau produite** du **E.KO IONISER** en pourcentage
 * 7 - **Température de l'eau** dans l'**E.KO IONISER** (pour 1501 la température de l'eau sortante, pour 1502 et 1503, la température de l'eau entrante)
 * 8 - **Débit d'eau** en L/min. Les valeurs ne sont affichées correctement que lorsque de l'eau s'écoule !
 * 9 - Total d'eau écoulée à travers l'**E.KO IONISER**
@@ -34,7 +34,7 @@ Vous pouvez également afficher les valeurs mesurées sous forme de texte :
 * 3 - Écran suivant
 * 4 - **Valeur guide d'entrée** en µSiemens/cm
 * 5 - **Valeur guide de sortie** en µSiemens/cm
-* 6 - **Qualité de l'eau produite** du **E.KO IONISER** en pour cent
+* 6 - **Qualité de l'eau produite** du **E.KO IONISER** en pourcentage
 * 7 - **Température de l'eau** dans l'**E.KO IONISER** (pour 1501 la température de l'eau sortante, pour 1502 et 1503, la température de l'eau entrante)
 * 8 - **Débit d'eau** en L/min. Les valeurs ne sont affichées correctement que lorsque de l'eau s'écoule !
 * 9 - Total d'eau écoulée à travers l'**E.KO IONISER**
@@ -65,7 +65,7 @@ Aperçu des faits et paramétrages les plus importants.
 * 3 - Écran suivant
 * 4 - Numéro de version et de série
 * 5 - État des divers composants
-* 6 - Quel **E.KO IONISER** est utilisé. Le paramètre standard est 1501 et doit être modifié manuellement en 1502/1503 sur l'écran « CONFIGURATION » dans la zone « Système ». À l'avenir, la détection sera automatique.
+* 6 - Type d'**E.KO IONISER** utilisé. Le paramètre standard est 1501 et doit être modifié manuellement en 1502/1503 sur l'écran « CONFIGURATION » dans la zone « Système ». À l'avenir, la détection sera automatique.
 * 7 - Affichage du **code QR** ou de l'**adresse**, afin de se connecter au navigateur avec  **Korrostop4.0**
 * 8 - Informations complémentaires sur la **connexion au réseau** correspondant 
 * 9 - **L'utilisateur connecté** est affiché (ou peut être déconnecté ici). La connexion utilisateur est seulement obligatoire pour la modification des paramètres et les fonctionnalités élargies.
