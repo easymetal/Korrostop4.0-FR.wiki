@@ -34,7 +34,7 @@ La livraison standard comprend 2 valises : Le kit d'_**instrument de mesure Korr
 * `K5 - Écran tactile`
 * `K6 - Poignée`
 * `K6.1 - Stylet`
-* `K7 - Codeur de rotation`
+* `K7 - Bouton rotatif`
 * `K8 - Raccord électrique`
 * `K9 - Cache pour la fiche d'extension`
 * `K9.1 - Affichage de service`
