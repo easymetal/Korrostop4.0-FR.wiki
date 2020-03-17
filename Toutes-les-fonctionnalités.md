@@ -130,7 +130,7 @@ Pression max. de l'eau|**6 bar** (_**ToDo easymetal**_)
 
 [Vers le répertoire](#Répertoire)
 
-# Propriétés physiques
+# Propriétés électriques
 
 Domaine|Propriété|Valeur
 -|-|-
