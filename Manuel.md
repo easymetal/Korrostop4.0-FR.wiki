@@ -8,7 +8,7 @@ Le manuel constitue la partie principale de la documentation du logiciel. Lire l
     1. [Numérique](Manuel-Numérique)
     1. [Historique](Manuel-Historique)
 1. [About](Manuel-About)
-1. [Config](Manuel-Config)
+1. [Configuration](Manuel-Configuration)
     1. [Connexion](Manuel-Configuration-Connexion)
     1. [Date / Heure](Manuel-Configuration-Date-Heure)
     1. [Langues](Manuel-Configuration-Langues)
