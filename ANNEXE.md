@@ -1,6 +1,6 @@
 Vous trouverez ici de plus amples informations sur des thèmes en particulier.
 
-1. Claviers virtuels](ANNEXE-claviers-virtuels) Comment fonctionnent les « claviers virtuels » 
+1. [Claviers virtuels](ANNEXE-claviers-virtuels) Comment fonctionnent les « claviers virtuels » 
     1. [Saisie numérique](ANNEXE-Saisie-numérique) Entrée de données principalement numériques
     1. [Saisie de texte](ANNEXE-Saisie-de-texte) Entrée de données texte principalement
 1. [Cartes SD](ANNEXE-Cartes-SD) Quelles cartes SD sont prises en charge, comment préparer une carte SD
