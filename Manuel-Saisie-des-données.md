@@ -11,7 +11,7 @@ L'**écran réagit par pression**. Le bouton-poussoir rotatif peut être tourné
 
 Vous pouvez utiliser les **flèches grises du haut** (![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/left.jpg) ou ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/right.jpg)), können sie zum **vorherigen** oder **nächsten** Bildschirm wechseln.
 
-En appuyant sur le **texte en blanc**, vous passez au **clavier virtuel**, voir aussi [ANNEXE Claviers](ANNEXE-Claviers). Vous pouvez utiliser le **clavier virtuel** pour saisir des **chiffres** ou du **texte**, puis revenir à l'écran.zurückkehren.
+En appuyant sur le **texte en blanc**, vous passez au **clavier virtuel**, voir aussi [ANNEXE Claviers](ANNEXE-claviers-virtuels). Vous pouvez utiliser le **clavier virtuel** pour saisir des **chiffres** ou du **texte**, puis revenir à l'écran.zurückkehren.
 
 # Fonctionnement via le bouton-poussoir rotatif
 Vous pouvez passer d'un écran à l'autre en **tournant** le bouton-poussoir. Selon la **direction** choisie, l’**écran précédent** ou **suivant** est sélectionné.
