@@ -15,7 +15,7 @@ Le logiciel est régulièrement adapté et étendu. Un mécanisme de mise à jou
 ## Comment s'informer d'une nouvelle mise à jour ?
 * Vous pouvez le vérifier vous-même via _**Korrostop**_. 
 * Un autocollant lors du remplacement d‘un **E.KO IONISER** indique les nouvelles versions.
-* Sur le site Web d' [**easymetal** Webseite](https://www.easymetal.com/) et sur [GitHub](https://github.com/easymetal/Korrostop4.0-FR/) sous [Versions](Versions).
+* Sur le site Web d' [**easymetal**](https://www.easymetal.com/fr.html) et sur [GitHub](https://github.com/easymetal/Korrostop4.0-FR/) sous [Versions](Versions).
 * Bien entendu, votre revendeur sera informé des nouvelles mises à jour.
 
 ## Comment fonctionne une mise à jour
