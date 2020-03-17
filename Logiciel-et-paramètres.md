@@ -81,7 +81,7 @@ L'intégration simple dans le réseau de votre entreprise, les nombreuses possib
 Le logiciel est régulièrement adapté et étendu. Vous pouvez obtenir des mises à jour via Internet ou une carte SD. Comment s'informer d'une nouvelle mise à jour ?
 * Vous pouvez le vérifier vous-même via **Korrostop**.
 * Un autocollant lors du remplacement d'un **E.KO IONISER** indique une nouvelle mise à jour.
-* Sur le site Web d'_**easymetal**_ sur https://www.easymetal.com/ et sur GitHub https://github.com/easymetal/Korrostop4.0-FR/.
+* Sur le site Web d'_**easymetal**_ sur https://www.easymetal.com/fr.html et sur GitHub https://github.com/easymetal/Korrostop4.0-FR/.
 * Bien entendu, votre **revendeur** sera informé des nouvelles mises à jour.
 
 > Nous vous recommandons vivement de toujours installer les dernières mises à jour.
