@@ -2,6 +2,7 @@
 
 Version|Publication|Note relative|De la version
 -|-|-|-
+SYS412003|24.04.2020|Mettre à jour la version|SYS202002
 SYS412002|28.01.2020|Première version publiée|SYS202001
 SYS412001|23.12.2019|Version initiale - n'a pas été publiée|\-\-\-
 
