@@ -2,8 +2,8 @@
 
 Version|Publication|Note relative|De la version
 -|-|-|-
-SYS412003|24.04.2020|Mettre à jour la version|SYS202002
-SYS412002|28.01.2020|Première version publiée|SYS202001
+SYS412003|24.04.2020|Mettre à jour la version|SYS412002
+SYS412002|28.01.2020|Première version publiée|SYS412001
 SYS412001|23.12.2019|Version initiale - n'a pas été publiée|\-\-\-
 
 # Versions documentation
@@ -27,7 +27,7 @@ La version de l'écran est abrégée en **HMI** (pour **H**uman **M**achine **I*
 La documentation ne comporte qu'un numéro de version majeur et un numéro de version mineur. La version actuelle est **1.0**. Nous nous réservons le droit de ne pas apporter de modifications mineures telles que des erreurs de frappe ou de formulations pour une meilleure compréhension, car **GitHub** rend lui-même toutes les modifications transparentes.
 
 ---
-## Details zu SYS202003
+## Details zu SYS412003
 Solved issues:
 1. **General:**
     1. Start problems of network, WEB Server and SNTP Client was solved. At some devices NET/WEB services didn’t start. We adapted the start function.
