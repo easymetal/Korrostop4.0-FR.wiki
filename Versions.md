@@ -29,7 +29,7 @@ La documentation ne comporte qu'un numéro de version majeur et un numéro de ve
 
 ---
 
-## Details for SYS412004
+## Détails sur SYS412004
 Solved issue: At some devices the Screen freezes after several hours.    
 **Duration**: Several minutes depending on your internet connection.
 
@@ -37,7 +37,7 @@ Solved issue: At some devices the Screen freezes after several hours.
 
 ---
 
-## Details zu SYS412003
+## Détails sur SYS412003
 Solved issues:
 1. **General:**
     1. Start problems of network, WEB Server and SNTP Client was solved. At some devices NET/WEB services didn’t start. We adapted the start function.
