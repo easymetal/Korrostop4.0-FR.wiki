@@ -2,6 +2,7 @@
 
 Version|Publication|Note relative|De la version
 -|-|-|-
+SYS412005|29.06.2020|Hotfix|SYS412004
 SYS412004|02.06.2020|Hotfix|SYS412003
 SYS412003|24.04.2020|Mettre à jour la version|SYS412002
 SYS412002|28.01.2020|Première version publiée|SYS412001
@@ -26,6 +27,14 @@ La version de l'écran est abrégée en **HMI** (pour **H**uman **M**achine **I*
 
 ### 4. La documentation
 La documentation ne comporte qu'un numéro de version majeur et un numéro de version mineur. La version actuelle est **1.0**. Nous nous réservons le droit de ne pas apporter de modifications mineures telles que des erreurs de frappe ou de formulations pour une meilleure compréhension, car **GitHub** rend lui-même toutes les modifications transparentes.
+
+---
+
+## Détails sur SYS412005
+Solved issue: Flow sensor has been calibrated.   
+**Duration**: Several minutes depending on your internet connection.
+
+[retour](#Versions-logiciel)
 
 ---
 
