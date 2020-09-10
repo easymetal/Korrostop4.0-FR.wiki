@@ -1,1 +1,1 @@
-> # Ce chapitre apparaîtra fin avril 2020
+> # Ce chapitre de la documentation est en cours. 
