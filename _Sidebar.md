@@ -48,7 +48,6 @@
 1. [Cartes SD](ANNEXE-Cartes-SD)
 1. [Format de données journal](ANNEXE-Format-de-données-journal)
 1. [Éléments linguistiques](ANNEXE-Éléments-linguistiques) _(en construction)_
-1. [Commandes des consoles](ANNEXE-Commandes-des-consoles) _(en construction)_
 1. [USB de série](ANNEXE-USB-de-série)
 1. [Zones horaires](ANNEXE-Zones-horaires)
 
