@@ -36,6 +36,7 @@ Deux possibilités :
 * Préparer la carte SD 
   * Partitionner/formater la carte SD
   * Télécharger la mise à jour sur Internet, la dézipper et la copier sur la carte SD
+* L'appareil de mesure ne doit pas être connecté à d'autres appareils via USB pendant le processus de mise à jour.
 * Installation
 * Les données sont automatiquement supprimées de la carte SD après la mise à jour. 
 * Le système redémarre 2 fois
