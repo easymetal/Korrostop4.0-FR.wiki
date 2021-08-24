@@ -144,7 +144,7 @@ There is a very useful function for comparing values and avoid flickering: `Trig
 
 Syntax: `bool trigger(bool currentstate, number value, number minthreshold, number maxthreshold)`
 
-For further information see [this chapter](https://github.com/easymetal/Korrostop4.0-EN/wiki/APPENDIX-Language-elements).
+For further information see [this chapter](https://github.com/easymetal/Korrostop4.0-FR/wiki/ANNEXE-Éléments-linguistiques).
 
 
 **Possible parameters and operators:**
@@ -190,4 +190,4 @@ Operators:
 
 Generally there can be used every function that evaluate to an Boolean Value. There are a lot of Functions, Constants and Language Constructs like `if then else endif` or user defined `variables`. 
 
-For further information see [this chapter](https://github.com/easymetal/Korrostop4.0-EN/wiki/APPENDIX-Language-elements).
+For further information see [this chapter](https://github.com/easymetal/Korrostop4.0-FR/wiki/ANNEXE-Éléments-linguistiques).
