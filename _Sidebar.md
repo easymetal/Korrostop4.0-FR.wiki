@@ -36,8 +36,8 @@
 1. [Webserver](Manuel-Webserver) _(en construction)_
 1. [Restserver](Manuel-Restserver) _(en construction)_
 1. [Système de droits](Manuel-Système-de-droits) _(en construction)_
-1. [Console](Manuel-Console)
-1. [Commande PLC](Manuel-Commande-PLC) 
+1. [Console](Manuel-Console) EN
+1. [Commande PLC](Manuel-Commande-PLC) EN
 1. [Automatisation des processus](Manuel-Automatisation-des-processus) _(en construction)_
 1. [Connexion au réseau](Manuel-Connexion-au-réseau) _(en construction)_
 
@@ -46,9 +46,9 @@
     1. [Saisie numérique](ANNEXE-Saisie-numérique)
     1. [Saisie de texte](ANNEXE-Saisie-de-texte)
 1. [Cartes SD](ANNEXE-Cartes-SD)
-1. [Format de données journal](ANNEXE-Format-de-données-journal)
+1. [Format de données journal](ANNEXE-Format-de-données-journal) EN
 1. [Éléments linguistiques](ANNEXE-Éléments-linguistiques) _(en construction)_
-1. [USB de série](ANNEXE-USB-de-série)
+1. [USB de série](ANNEXE-USB-de-série) EN
 1. [Zones horaires](ANNEXE-Zones-horaires)
 
 #### [Versions](Versions)
