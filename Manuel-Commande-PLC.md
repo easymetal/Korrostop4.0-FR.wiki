@@ -94,7 +94,7 @@ Binding your external signal to the *Colour Schema* have the benefit, that you h
 
 If you bind your external signals to *Telemetry* you have more control to the behaviour. But it is a little bit more complex to configure it.
 
-But both alternatives are configured with the same [screen](https://github.com/easymetal/Korrostop4.0-EN/wiki/Manual-Configuration-PLC). Enter your expression for one or both channels. If the expression is too large for text box, you can split it in to parts. Internal they are connected to one string.
+But both alternatives are configured with the same [screen](https://github.com/easymetal/Korrostop4.0-FR/wiki/Manuel-Configuration-PLC). Enter your expression for one or both channels. If the expression is too large for text box, you can split it in to parts. Internal they are connected to one string.
 
 ## Expressions
 
