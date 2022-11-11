@@ -77,7 +77,7 @@ Le système est maintenant prêt à être installé :
 
 Après ` 3 - Démarrer l'installation `, l'image suivante apparaît (similaire à l'écran de démarrage, mais avec des informations différentes) :
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgUpdate3_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page0.PNG)
 
 Ensuite, l’écran de démarrage habituel suit.
 ### L'installation est maintenant terminée !
