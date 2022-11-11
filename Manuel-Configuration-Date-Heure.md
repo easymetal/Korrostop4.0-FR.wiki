@@ -20,7 +20,7 @@
 
 Grâce à la sélection rapide de `3 Zones horairess`, vous accédez à la sélection des fuseaux horaires les plus importants :
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgTimezoneSelect_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2013%20-%20github.png)
 * 1 - Écran précédent sans reprise de données
 * 2 - Numéro de série
 * 3 - Fuseau horaire (à titre indicatif ou liste de villes)
