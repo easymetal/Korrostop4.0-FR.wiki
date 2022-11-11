@@ -4,7 +4,7 @@ _**Korrostop4.0**_ affiche les valeurs mesurées en couleur. Les valeurs limites
 
 > Si une valeur mesurée ne doit pas passer par les 5 couleurs, on peut utiliser des valeurs limites ne pouvant jamais être atteintes (comme la conductance négative p. ex.). Les valeurs doivent toujours être supérieures ou égales à la valeur précédente, de gauche à droite.
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgAlarm_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2022%20-%20github.png)
 
 * 1 - Écran précédent
 * 2 - Rouge jusqu'à : voir l'indication ci-dessus
