@@ -45,7 +45,7 @@ Deux possibilités :
 
 ## Situation initiale
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgUpdate0_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2010%20-%20github.png)
 * 1 - Écran précédent
 * 2 - Configuration d’un serveur de mise à jour spécifique à l’entreprise et d’un chemin d'accès WEB. (uniquement après coordination et mise à disposition de votre informatique interne)
 * 3 - Sauvegarde des paramètres ci-dessus
@@ -71,8 +71,8 @@ Après ` 4 - Démarrer le téléchargement `, il s'affiche ce qui suit : Veuille
 Le système est maintenant prêt à être installé :
 
 ![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgUpdate2_small.jpg)
-* 1 - la mise à jour sur la carte SD est SYS202002
-* 2 - la mise à jour sur internet est SYS202002
+* 1 - la mise à jour sur la carte SD est SYS202005
+* 2 - la mise à jour sur internet est SYS202005
 * 3 - Démarrer l'installation
 
 Après ` 3 - Démarrer l'installation `, l'image suivante apparaît (similaire à l'écran de démarrage, mais avec des informations différentes) :
