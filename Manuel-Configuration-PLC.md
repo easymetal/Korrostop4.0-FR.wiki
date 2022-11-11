@@ -1,6 +1,6 @@
 Ici, vous pouvez _programmer_ le moment où les sorties API (PLC) sont commutées.
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgPLC_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2017%20-%20github.png)
 
 * 1 - Écran précédent
 * 2 - Fonction Canal 1 : première ligne
