@@ -1,6 +1,6 @@
 De nombreux paramètres peuvent être modifiés dans la configuration. En quittant un domaine, un redémarrage du système est demandé. Les paramètres modifiés ne deviennent actifs qu'après un redémarrage du système.
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgConfig_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%206%20-%20github.png)
 * 1 - Écran précédent
 * 2 - **Nom de l'appareil** (sur la base du numéro de série, peut toutefois être modifié à tout moment)
 * 3 - Écran suivant
