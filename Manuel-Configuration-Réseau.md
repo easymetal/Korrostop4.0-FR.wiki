@@ -45,7 +45,7 @@ La connexion au réseau offre les avantages suivants :
 
 ### Vous accédez à l'écran suivant via * `8 - Recherche automatique de tous les réseaux WLAN disponibles` :
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgWifiscan_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2014%20-%20github.png)
 * 1 - Écran précédent
 * 2 - Liste des réseaux WLAN trouvés 
     * 3 - Nom
