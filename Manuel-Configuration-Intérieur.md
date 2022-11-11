@@ -1,6 +1,6 @@
 Diverses informations sur le système interne. Cet écran est utilisé pour la vérification du système et le dépannage par le personnel d'assistance.
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgInternals_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2021%20-github.jpg)
 * 1 - Écran précédent
 * 2 - Commutation entre les différentes informations
 * 3 - Liste numérotée des informations
