@@ -7,7 +7,7 @@ La connexion au réseau offre les avantages suivants :
 
 > Veuillez noter que les configurations de réseau ne peuvent être effectuées qu'en accord avec votre administrateur informatique ou de réseau.
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgNetwork_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2012%20-%20github.png)
 * 1 - Écran précédent
 * 2 - (Dés)activation du réseau câblé (LAN)
 * 3 - Détail configuration LAN
