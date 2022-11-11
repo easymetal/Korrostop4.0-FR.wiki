@@ -2,7 +2,7 @@ Il est possible de gérer jusqu'à 6 utilisateurs et 3 rôles différents (Admin
 
 > Cet écran n'est visible que pour les utilisateurs connectés avec le rôle Administrateur.
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgUser_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2016%20github.png)
 * 1 - Écran précédent
 * 2 - Nom d'utilisateur : doit être unique et comporter au moins 4 caractères
 * 3 - Mot de passe : doit être unique et comporter au moins 4 caractères
