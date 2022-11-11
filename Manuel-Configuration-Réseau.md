@@ -59,7 +59,7 @@ La connexion au réseau offre les avantages suivants :
 
 ### Vous accédez à l'écran suivant via * `7 - Détail configuration POINT D'ACCÈS` :
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgNetworkAP_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/network%20AP%20-%20github.png)
 * 1 - Écran précédent
 * 2 - Nom d'hôte (accessibilité de cet appareil via votre propre POINT D'ACCÈS)
 * 3 - SSID (nom) de votre réseau WLAN
