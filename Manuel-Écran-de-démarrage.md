@@ -3,7 +3,7 @@ Dès que _**Korrostop4.0**_ est branché sur le courant, le programme démarre e
 Les numéros de version affichés ne sont pertinents que dans les cas d'assistance (peuvent également être lus ultérieurement sur l'écran de visualisation **About**). Les données sont automatiquement affichées. _Les interactions avec les utilisateurs ne sont pas prévues ici._
 
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/PgBoot_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%200%20-%20github.png)
 * 1 - Version écran
 * 2 - Version programme
 * 3 - Informations de démarrage
