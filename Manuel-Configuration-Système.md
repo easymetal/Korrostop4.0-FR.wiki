@@ -1,6 +1,6 @@
 Paramètres des propriétés du système.
 
-![Image](https://github.com/easymetal/Korrostop4.0-FR/blob/master/Images/pgSystem_small.jpg)
+![Image](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2015%20-%20github.png)
 
 * 1 - Écran précédent
 * 2 - Le nom de cet appareil : voir plus bas pour les détails
