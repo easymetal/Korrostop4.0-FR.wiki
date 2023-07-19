@@ -15,7 +15,8 @@ _**Korrostop4.0**_ affiche les valeurs mesurées en couleur. Les valeurs limites
 * 7 - Toutes les valeurs limites pour la conductance en sortie
 * 8 - Toutes les valeurs limites pour la qualité de l'eau de l' _**E.KO IONISER**_ 
 * 9 - Toutes les valeurs limites pour la température de l'eau
-* 10 - Toutes les valeurs limites pour la température de la puce - température de la partie électronique - (actuellement non utilisée)
-* 11 - Détermine si les éléments individuels des écrans de données doivent clignoter en cas de données de mesure non valides.
+* 10 - Toutes les valeurs de seuil pour le débit
+* 11 - Toutes les valeurs limites pour la température de la puce - température de la partie électronique - (actuellement non utilisée)
+* 12 - Détermine si les éléments individuels des écrans de données doivent clignoter en cas de données de mesure non valides.
 
 > Lors de la livraison, ces valeurs sont optimisées pour les machines EDM. Les valeurs peuvent être ajustées à tout moment pour d'autres domaines d'utilisation.
