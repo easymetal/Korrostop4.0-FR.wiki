@@ -7,7 +7,7 @@ Matériau|**ABS, fibre de verre renforcée** _3)_
 Température de stockage|**5°C** à **70°C**
 Température de service|**5°C** à **50°C**
 Humidité de l'air _4)_|Humidité relative de l'air **10%** à **90%**
-Débit mesurable max.|**0 L/min** à **25 L/min**
+Débit mesurable max.|**2 L/min** à **40 L/min**
 Pression max. de l'eau|**6 bars** (_**ToDo easymetal**_)
 > 1. : Veuillez noter que les facteurs limitatifs ne dépendent pas de **Korrostop4.0** mais de votre machine EDM et de l'**E.KO IONISER** ou de leurs paramètres de fonctionnement !
 > 1. : sans raccords
